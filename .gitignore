@@ -1,0 +1,8 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+backend/models/*.joblib
+backend/models/model_metadata.json
+.env

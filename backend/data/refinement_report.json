@@ -1,0 +1,23 @@
+{
+  "rows_in": 498865,
+  "dropped_missing_or_nonnumeric": 11,
+  "drug_names_before": 6244,
+  "drug_names_after": 5350,
+  "cell_lines_before": 123,
+  "cell_lines_after": 122,
+  "dropped_self_pairs": 382,
+  "dropped_exact_duplicates": 222,
+  "dropped_abs_gt_100": 345,
+  "rows_out": 497905,
+  "unique_pairs_x_cell": 405214,
+  "score_summary": {
+    "count": 497905.0,
+    "mean": -2.19,
+    "std": 8.979,
+    "min": -97.514,
+    "25%": -5.76,
+    "50%": -1.738,
+    "75%": 1.685,
+    "max": 98.116
+  }
+}
